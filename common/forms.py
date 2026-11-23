@@ -19,6 +19,6 @@ class CommentForm(forms.ModelForm):
     fields = ['text']
     widgets = {
         'text': forms.Textarea(
-            attrs={'rows': 2, 'placeholder': 'Add a constructive comment...'}
+            attrs={'rows': 2, 'placeholder': 'Add a constructive comment...', 'class': 'form-control'}
         ),
     }

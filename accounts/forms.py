@@ -18,12 +18,20 @@ class CustomUserCreationForm(UserCreationForm):
                 'required': 'Please enter your email address.',
             },
         }
+        widgets = {
+            'email': forms.EmailInput(attrs={'class': 'form-control', 'placeholder': 'Email'}),
+        }
 
 
 class ProfileEditForm(forms.ModelForm):
     class Meta:
         model = Profile
         fields = ['first_name', 'last_name', 'profile_image']
+        widgets = {
+            'first_name': forms.TextInput(attrs={'class': 'form-control'}),
+            'last_name': forms.TextInput(attrs={'class': 'form-control'}),
+            'profile_image': forms.ClearableFileInput(attrs={'class': 'form-control'}),
+        }
 
 
 class ProfileDeleteForm(forms.Form):
@@ -39,9 +47,9 @@ class EmailAuthenticationForm(AuthenticationForm):
 
         self.fields['username'] = forms.EmailField(
             label='Email address',
-            widget=forms.EmailInput(attrs={'autofocus': True, 'autocomplete': 'email'})
+            widget=forms.EmailInput(attrs={'autofocus': True, 'autocomplete': 'email', 'class': 'form-control'}),
         )
         self.fields['password'].label = 'Password'
         self.fields['password'].widget = forms.PasswordInput(
-            attrs={'autocomplete': 'current-password'}
+            attrs={'autocomplete': 'current-password', 'class': 'form-control'}
         )

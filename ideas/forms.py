@@ -9,8 +9,8 @@ class IdeaBaseForm(forms.ModelForm):
         model = Idea
         fields = ['title', 'description', 'category', ]
         widgets = {
-            'title': forms.TextInput(attrs={'placeholder': 'Insert title here'}),
-            'description': forms.Textarea(attrs={'placeholder': 'Describe your idea here'}),
+            'title': forms.TextInput(attrs={'placeholder': 'Insert title here', 'class': 'form-control'}),
+            'description': forms.Textarea(attrs={'placeholder': 'Describe your idea here', 'class': 'form-control'}),
         }
         error_messages = {
             'title': {
