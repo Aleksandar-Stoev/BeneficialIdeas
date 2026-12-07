@@ -1,0 +1,274 @@
+[
+{
+  "model": "auth.group",
+  "fields": {
+    "name": "Moderators",
+    "permissions": [
+      [
+        "change_idea",
+        "ideas",
+        "idea"
+      ],
+      [
+        "delete_idea",
+        "ideas",
+        "idea"
+      ]
+    ]
+  }
+},
+{
+  "model": "auth.group",
+  "fields": {
+    "name": "Regular Users",
+    "permissions": []
+  }
+},
+{
+  "model": "accounts.benevolentuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$HF5PrYakSwbb6AEaI6awir$1qCILBZbJwZ16RTnk4WVrreOD5/Oj53VGsfHvSC0hMo=",
+    "last_login": "2026-12-07T08:22:29.923Z",
+    "is_superuser": true,
+    "email": "admin@beneficialideas.com",
+    "is_active": true,
+    "is_staff": true,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.benevolentuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$9Ev2tdGF4cFittQrh7Y4gD$qX+S8MsLYmzBTt6wyh+hSCKkJi2HquEhgwG80Em1mX0=",
+    "last_login": "2026-11-23T17:47:22.239Z",
+    "is_superuser": false,
+    "email": "test@test.bg",
+    "is_active": true,
+    "is_staff": true,
+    "groups": [
+      [
+        "Moderators"
+      ]
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.benevolentuser",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$S6LFtOFDuGEhbN6Y6oj9Nr$ovvcVbnkxKbsF1NF85xIaT6p2FG9QMDCnf++7IYO+ZA=",
+    "last_login": "2026-11-15T17:07:55.954Z",
+    "is_superuser": false,
+    "email": "test1@test1.com",
+    "is_active": true,
+    "is_staff": false,
+    "groups": [
+      [
+        "Regular Users"
+      ]
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.profile",
+  "pk": 1,
+  "fields": {
+    "first_name": "Benelovent",
+    "last_name": "User",
+    "profile_image": "profile_pics/sdfty.jpg",
+    "inspiration_coins": 1100,
+    "supported_ideas": []
+  }
+},
+{
+  "model": "accounts.profile",
+  "pk": 2,
+  "fields": {
+    "first_name": "",
+    "last_name": "",
+    "profile_image": "",
+    "inspiration_coins": 290,
+    "supported_ideas": [
+      2
+    ]
+  }
+},
+{
+  "model": "accounts.profile",
+  "pk": 3,
+  "fields": {
+    "first_name": "",
+    "last_name": "",
+    "profile_image": "",
+    "inspiration_coins": 400,
+    "supported_ideas": []
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 1,
+  "fields": {
+    "name": "sports",
+    "slug": "sports",
+    "description": "sport == health"
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 2,
+  "fields": {
+    "name": "fun",
+    "slug": "fun",
+    "description": "fun is all about it"
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 3,
+  "fields": {
+    "name": "Art & Creativity",
+    "slug": "art-creativity",
+    "description": "Everything about design, crafts (DIY), music, writing, photography, and new ways of expressing creativity."
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 4,
+  "fields": {
+    "name": "Charity & Community",
+    "slug": "charity-community",
+    "description": "Social causes, volunteering, ideas for improving the neighborhood or the city, or for helping people in need."
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 5,
+  "fields": {
+    "name": "Health & Wellness",
+    "slug": "health-wellness",
+    "description": "A space for ideas related to healthy eating, mental health, sleep, meditation, and caring for the body and mind."
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 6,
+  "fields": {
+    "name": "Education & Self-Improvement",
+    "slug": "education-self-improvement",
+    "description": "Ideas for learning, new courses, productivity methods, personal growth, and knowledge sharing."
+  }
+},
+{
+  "model": "categories.category",
+  "pk": 7,
+  "fields": {
+    "name": "Eco & Green",
+    "slug": "eco-green",
+    "description": "Ideas for environmental protection, recycling, waste reduction, and a more sustainable lifestyle in everyday life."
+  }
+},
+{
+  "model": "common.comment",
+  "pk": 1,
+  "fields": {
+    "idea": 3,
+    "author": [
+      "admin@beneficialideas.com"
+    ],
+    "text": "Nice idea!",
+    "created_at": "2026-11-07T21:03:15.165Z"
+  }
+},
+{
+  "model": "ideas.idea",
+  "pk": 1,
+  "fields": {
+    "title": "Box for \"Ugly but Tasty\" Fruits",
+    "description": "An initiative to partner with local markets to purchase at a lower price fruits and vegetables that are imperfect in appearance and would otherwise be discarded.",
+    "author": [
+      "admin@beneficialideas.com"
+    ],
+    "inspiration_coins": 0,
+    "status": "PENDING",
+    "created_at": "2026-11-07T20:47:38.056Z",
+    "updated_at": "2026-11-12T17:54:09.141Z",
+    "category": [
+      7
+    ]
+  }
+},
+{
+  "model": "ideas.idea",
+  "pk": 2,
+  "fields": {
+    "title": "Shared Notes Bank",
+    "description": "a platform for rating and sharing lectures and exam topics",
+    "author": [
+      "admin@beneficialideas.com"
+    ],
+    "inspiration_coins": 10,
+    "status": "PENDING",
+    "created_at": "2026-11-07T20:54:23.673Z",
+    "updated_at": "2026-11-07T21:02:08.447Z",
+    "category": [
+      6
+    ]
+  }
+},
+{
+  "model": "ideas.idea",
+  "pk": 3,
+  "fields": {
+    "title": "mass picnic in the park",
+    "description": "Meeting people and having good food is always a good idea.",
+    "author": [
+      "test@test.bg"
+    ],
+    "inspiration_coins": 0,
+    "status": "APPROVED",
+    "created_at": "2026-11-07T21:01:57.057Z",
+    "updated_at": "2026-11-12T17:52:57.247Z",
+    "category": [
+      2
+    ]
+  }
+},
+{
+  "model": "ideas.idea",
+  "pk": 18,
+  "fields": {
+    "title": "The API Idea",
+    "description": "Create an Idea with DRF",
+    "author": [
+      "admin@beneficialideas.com"
+    ],
+    "inspiration_coins": 0,
+    "status": "PENDING",
+    "created_at": "2026-12-07T09:28:13.876Z",
+    "updated_at": "2026-12-07T09:28:13.876Z",
+    "category": []
+  }
+},
+{
+  "model": "supplies.supplies",
+  "pk": 1,
+  "fields": {
+    "idea": 1,
+    "name": "baskets",
+    "quantity": 17,
+    "is_secured": true
+  }
+},
+{
+  "model": "supplies.supplies",
+  "pk": 2,
+  "fields": {
+    "idea": 3,
+    "name": "blankets",
+    "quantity": 15,
+    "is_secured": false
+  }
+}
+]
