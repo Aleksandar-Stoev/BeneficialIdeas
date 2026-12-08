@@ -2,6 +2,9 @@
 
 A web application developed as a course project for the **Django Advanced** course at **SoftUni**.
 
+## Live Deployment (Azure)
+- **App URL:** https://beneficialideas-e3dxgeaxbbb9bggb.polandcentral-01.azurewebsites.net/
+
 ## Getting Started (Local Development)
 
 ### Installation & Setup
@@ -20,11 +23,11 @@ A web application developed as a course project for the **Django Advanced** cour
 3. Install dependencies:
    ```bash
    pip install -r requirements.txt
+   ```
    
 4. Environment variables setup:
    * Copy the `.env.example` file and rename it to `.env`.
    * Open `.env` and fill in your local PostgreSQL credentials (`DB_USER`, `DB_PASSWORD`, etc.) and any `SECRET_KEY`.
-   ```
    
 5. Database Setup:
    * Create a blank PostgreSQL database using the name you specified as `DB_NAME` in your `.env` file.
@@ -36,7 +39,7 @@ A web application developed as a course project for the **Django Advanced** cour
    ```
 7. Load initial test data (Admin user, categories, and ideas):
    ```bash
-   python manage.py loaddata test_data.json
+   python manage.py loaddata seed_data.json
    ```
 8. Start the development server:
    ```bash
